@@ -11,7 +11,7 @@
     "test": "grunt test --node-env=test"
   },
   "dependencies": {
-    "aws-sdk": "2.4.7",
+    "aws-sdk": "2.814.0",
     "bluebird": "3.4.1",
     "boom": "4.0.0",
     "buf": "0.1.0",
