@@ -19,7 +19,7 @@
     "catbox-redis": "3.0.1",
     "checksum": "0.1.1",
     "compute-cluster": "0.0.9",
-    "convict": "2.0.0",
+    "convict": "6.2.5",
     "fxa-notifier-aws": "1.0.0",
     "gm": "1.22.0",
     "hapi": "14.2.0",
